@@ -38,7 +38,7 @@ To run MDT Spell locally:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/mdt-spell.git
+   git clone https://github.com/Dania-K/mdt-spell.git
    ```
 
 2. Navigate into the project folder:
