@@ -1,16 +1,72 @@
-# React + Vite
+# MDT Spell
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**A Spelling Bee Management and Student Practice Platform**
 
-Currently, two official plugins are available:
+MDT Spell is a web application designed to help MD Tutorials organize spelling bee activities, manage participants, and give students an interactive space to practice spelling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### Admin Portal
+- **Dashboard:** Overview of spelling bee activities.
+- **Participant Management:** Register, manage, and organize student participants.
+- **Word Bank:** Manage spelling words for practice and competitions.
+- **Practice Management:** Create and manage practice assignments.
+- **Competition Setup:** Create competitions and organize participants by grade.
+- **Judge Management:** Add and manage competition judges.
+- **Results:** View competition results and rankings.
+- **Analytics:** View available activity statistics.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Student Portal
+- Interactive spelling practice with audio pronunciation.
+- Practice progress and XP tracking.
+- Practice history and missed-word review.
+- Competition information.
+- Leaderboard with sample demonstration data.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- Vite
+- CSS
+- Browser Local Storage
+
+## Getting Started
+
+To run MDT Spell locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/mdt-spell.git
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd mdt-spell
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Data Storage
+
+The application uses browser Local Storage to retain application data between sessions on the same browser.
+
+**Note:** The leaderboard currently uses sample demonstration data.
+
+## Project
+
+Developed for the MD Tutorials Hackathon.
